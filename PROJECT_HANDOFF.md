@@ -32,8 +32,8 @@ This document records the architectural evolution, code audit, responsive engine
 ```
 day-trip/
 ├── index.html                   # Master production HTML5 document (894 lines, all 10 sections)
-├── index.backup.html            # Original unstyled prototype backup preserved intact
-├── 001.mp4                      # Local travel video footage (5.40 MB)
+├── index.backup.html            # Original unstyled prototype backup with updated Travel Video embed
+├── 001.mp4                      # Retained local video asset; not used by the current YouTube embed
 ├── robots.txt                   # Search crawler directives
 ├── sitemap.xml                  # XML sitemap for search engine crawlers
 │
@@ -121,8 +121,8 @@ day-trip/
      - Keyboard Tab focus trapping and restoration for accessibility.
 
 7. **Section 07: Travel Video (`#video`)**
-   - Native HTML5 video player (`001.mp4`) showcasing the actual trip, with custom poster (`bang-lang-dam.jpg`), controls, and metadata preloading.
-   - Clean centered editorial description.
+   - Responsive 16:9 YouTube embed from the external channel กอล์ฟมาเยือน, with lazy loading and an accessible title.
+   - The caption attributes the video to its channel; the description introduces it without implying that the website owner recorded it.
 
 8. **Section 08: Travel Tips (`#tips`)**
    - 6 categorized cards: Clothing, Equipment, Transportation, Weather, Safety, Responsible Tourism.

@@ -32,8 +32,8 @@ This comprehensive audit was performed using static code analysis, DOM tree vali
 ```
 day-trip/
 ├── index.html                   # Master HTML5 document (894 lines, 10 sections)
-├── index.backup.html            # Original backup file preserved intact
-├── 001.mp4                      # Local travel video (5.40 MB)
+├── index.backup.html            # Original backup with updated Travel Video embed
+├── 001.mp4                      # Retained local video asset, not used by current Travel Video section
 ├── robots.txt                   # Search crawler directives
 ├── sitemap.xml                  # XML sitemap for search engines
 │

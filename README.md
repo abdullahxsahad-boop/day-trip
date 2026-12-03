@@ -50,7 +50,7 @@ Every destination, distance, timeline sequence, and travel tip presented on the 
 
 - **Interactive Itinerary Timeline:** Sequential 6-stop route tracker with synchronized visual card states and real-time encoded Google Maps search queries.
 - **Accessible Photo Lightbox Modal:** Pure Vanilla JS modal dialog featuring touch swipe navigation, keyboard controls (`Escape`, `ArrowLeft`, `ArrowRight`), live caption and counter (`1 / 9`), and keyboard Tab focus trapping.
-- **Native HTML5 Video Player:** Embedded local video player (`001.mp4`) showcasing authentic travel footage with custom poster image (`assets/images/bang-lang-dam.jpg`) and native controls.
+- **Responsive Travel Video:** Centered 16:9 YouTube embed from the external channel กอล์ฟมาเยือน, with an accessible title, channel attribution, and description.
 - **WAI-ARIA FAQ Accordion:** Interactive FAQ section using `aria-expanded` and `aria-controls` for seamless screen reader compatibility.
 - **Smart Sticky Navigation & Scrollspy:** Glassmorphism header that switches from transparent to frosted-glass on scroll, with active section highlighting powered by `IntersectionObserver`.
 - **Mobile Slide-out Drawer:** Responsive 44×44px hamburger menu with smooth cubic-bezier transitions, backdrop blur overlay, and automatic background scroll locking.
@@ -71,7 +71,7 @@ The application is structured into 10 semantic sections:
 | 04 | `#route` | Travel Route Timeline | `<section>` | Interactive 6-stop sequential timeline with active states and direct Google Maps navigation |
 | 05 | `#destinations` | Destinations Showcase | `<section>` | 5 comprehensive destination profiles with badges, operating hours, coordinates, and navigation links |
 | 06 | `#gallery` | Photo Gallery | `<section class="section--cream">` | Uniform 3×3 grid of 9 authentic photographs with interactive hover overlay and full modal lightbox |
-| 07 | `#video` | Travel Video | `<section>` | Responsive 16:9 native HTML5 video player documenting the actual motorcycle journey |
+| 07 | `#video` | Travel Video | `<section>` | Responsive 16:9 YouTube embed from the external channel กอล์ฟมาเยือน |
 | 08 | `#tips` | Travel Tips & Prep | `<section class="section--sage">` | 6 practical advisory cards covering attire, equipment, fuel, weather, safety, and responsible tourism |
 | 09 | `#faq` | Frequently Asked Questions | `<section>` | Accessible single-expand accordion answering common queries about safety, budgeting, and timing |
 | 10 | `#footer` | Site Footer | `<footer>` | Semantic landmark with site map, creator credits, GitHub repository link, and copyright notice |
@@ -94,10 +94,10 @@ The application is structured into 10 semantic sections:
 ```
 day-trip/
 ├── index.html                   # Master production HTML5 document (all 10 sections)
-├── index.backup.html            # Original prototype backup preserved intact
+├── index.backup.html            # Original prototype backup with updated Travel Video embed
 ├── robots.txt                   # Search crawler indexing rules
 ├── sitemap.xml                  # XML sitemap for search engine indexing
-├── 001.mp4                      # Native local travel footage (5.40 MB)
+├── 001.mp4                      # Retained local video asset; not used by the current YouTube embed
 │
 ├── assets/
 │   └── images/                  # High-resolution authentic trip photography
@@ -182,7 +182,7 @@ The project has been reviewed against **WCAG 2.2 AA** guidelines with verified t
 - **Non-blocking Lightbox Placeholder:** The modal lightbox image utilizes a transparent inline SVG data URI (`data:image/svg+xml,...`) to eliminate empty `src` GET requests on page load.
 - **Hardware Acceleration:** Animations and transitions utilize `transform` and `opacity` properties to ensure 60fps GPU-composited rendering.
 - **Resource Preconnection:** Google Fonts servers are preconnected via `<link rel="preconnect">` to minimize DNS resolution latency.
-- **Video Optimization:** The travel video (`001.mp4`) uses `preload="metadata"` and a static poster frame to prevent unnecessary background video data consumption on initial page render.
+- **Video Optimization:** The external YouTube iframe uses native lazy loading to avoid loading the player before it approaches the viewport.
 
 ---
 
@@ -262,4 +262,4 @@ This project serves as a showcase of core frontend engineering and design compet
 
 ## 17. Copyright & License
 
-© 2026 Abdullah Sahad — **YALA DAY TRIP**. All original photographs, videos, and custom website source code are protected. Distributed for portfolio presentation and educational demonstration.
+© 2026 Abdullah Sahad — **YALA DAY TRIP**. Original photographs and custom website source code are protected. Third-party media remains the property of its respective owners. Distributed for portfolio presentation and educational demonstration.
